@@ -11,6 +11,7 @@
 Рецепты для приготовления дома.
 
 - [🍚 Жареный рис с тунцом](recipes/home/tuna-fried-rice.md)
+- [🧇 Творожные вафли](recipes/home/cottage-cheese-waffles.md)
 
 ### 🏕️ Походные блюда и пикник
 
